@@ -1,0 +1,14 @@
+public class Magic {
+	public static void main(String[] args) {
+      int myNumber = 8;
+      int magicNumber=myNumber*myNumber; 
+      magicNumber += myNumber;
+      magicNumber /= myNumber;
+      magicNumber += 17;
+      magicNumber -= myNumber;
+      magicNumber /= 6;
+      System.out.println(magicNumber);
+	}
+}
+/*  No matter what integer you choose for myNumber, the operations always simplify to magicNumber = 3,
+So the program always prints 3   */
